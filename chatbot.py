@@ -1,7 +1,7 @@
 print("Welcome to My Chatbot!")
 
 while True:
-    user = input("You: ").lower()
+    user = input("You: ") strip().lower()
 
     if user == "hello":
         print("Bot: Hi!")
